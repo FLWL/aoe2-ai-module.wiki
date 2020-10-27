@@ -19,7 +19,7 @@
 <p align="right"><a href="#top">Top</a></p>
 
 ## protos/expert/expert_api.proto
-
+RPC calls provided by the Expert API subsystem.
 
 
 <a name="protos.expert.CommandList"></a>

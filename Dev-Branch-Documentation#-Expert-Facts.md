@@ -333,7 +333,7 @@
 <p align="right"><a href="#top">Top</a></p>
 
 ## protos/expert/fact/fact.proto
-
+Fact message and reply definitions for use with Expert API subsystem `ExecuteCommandList` call.
 
 
 <a name="protos.expert.fact.AttackSoldierCount"></a>

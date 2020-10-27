@@ -427,7 +427,7 @@
 <p align="right"><a href="#top">Top</a></p>
 
 ## protos/expert/action/action.proto
-
+Action message and reply definitions for use with Expert API subsystem `ExecuteCommandList` call.
 
 
 <a name="protos.expert.action.AcknowledgeEvent"></a>

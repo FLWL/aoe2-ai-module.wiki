@@ -17,7 +17,7 @@
 <p align="right"><a href="#top">Top</a></p>
 
 ## protos/ai_module_api.proto
-
+RPC calls that are general to the AI Module and do not belong to any subsystem.
 
 
 <a name="protos.UnloadReply"></a>
