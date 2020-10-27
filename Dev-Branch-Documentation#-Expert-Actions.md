@@ -433,13 +433,13 @@
 <a name="protos.expert.action.AcknowledgeEvent"></a>
 
 ### AcknowledgeEvent
-
+Reset a flag associated with an event such as a trigger so it could be used again.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| eventType | [int32](#int32) |  |  |
-| id | [int32](#int32) |  |  |
+| eventType | [int32](#int32) |  | type of event, such as a trigger |
+| id | [int32](#int32) |  | id of the event whose flag to reset |
 
 
 
@@ -449,7 +449,7 @@
 <a name="protos.expert.action.AcknowledgeEventResult"></a>
 
 ### AcknowledgeEventResult
-
+Reply for the `AcknowledgeEvent` action. No information is returned.
 
 
 

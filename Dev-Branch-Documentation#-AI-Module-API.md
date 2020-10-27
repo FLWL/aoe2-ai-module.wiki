@@ -23,7 +23,7 @@
 <a name="protos.UnloadReply"></a>
 
 ### UnloadReply
-
+`Unload` call reply. Currently empty.
 
 
 
@@ -33,7 +33,7 @@
 <a name="protos.UnloadRequest"></a>
 
 ### UnloadRequest
-
+`Unload` call parameters. Currently empty.
 
 
 
@@ -53,7 +53,7 @@
 
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
-| Unload | [UnloadRequest](#protos.UnloadRequest) | [UnloadReply](#protos.UnloadReply) |  |
+| Unload | [UnloadRequest](#protos.UnloadRequest) | [UnloadReply](#protos.UnloadReply) | Cancel any pending RPC calls, close the RPC server, remove detours and detach the AI Module from the game process. |
 
  
 

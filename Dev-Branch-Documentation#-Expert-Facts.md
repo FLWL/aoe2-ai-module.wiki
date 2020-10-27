@@ -339,7 +339,7 @@
 <a name="protos.expert.fact.AttackSoldierCount"></a>
 
 ### AttackSoldierCount
-
+Retrieve the amount of player&#39;s land military units designated as attackers
 
 
 
@@ -349,12 +349,12 @@
 <a name="protos.expert.fact.AttackSoldierCountResult"></a>
 
 ### AttackSoldierCountResult
-
+Reply for the `AttackSoldierCount` fact.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [int32](#int32) |  |  |
+| result | [int32](#int32) |  | number of player&#39;s land military units designated as attackers |
 
 
 

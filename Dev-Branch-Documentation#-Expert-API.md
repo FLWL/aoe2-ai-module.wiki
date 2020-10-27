@@ -25,13 +25,13 @@
 <a name="protos.expert.CommandList"></a>
 
 ### CommandList
-
+`ExecuteCommandList` call parameters.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| commands | [google.protobuf.Any](#google.protobuf.Any) | repeated |  |
+| playerNumber | [int32](#int32) |  | player number from 1-8 on which to execute the commands, must be an AI player |
+| commands | [google.protobuf.Any](#google.protobuf.Any) | repeated | list of commands to execute on behalf of that player |
 
 
 
@@ -41,13 +41,13 @@
 <a name="protos.expert.CommandResultList"></a>
 
 ### CommandResultList
-
+`ExecuteCommandList` call reply.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| results | [google.protobuf.Any](#google.protobuf.Any) | repeated |  |
+| playerNumber | [int32](#int32) |  | player number from 1-8 on which the commands were executed on |
+| results | [google.protobuf.Any](#google.protobuf.Any) | repeated | list of results for each command in the same order as the originally sent in the command list |
 
 
 
@@ -57,7 +57,7 @@
 <a name="protos.expert.ResolveConstRequest"></a>
 
 ### ResolveConstRequest
-
+Experimental. Currently unsupported.
 
 
 | Field | Type | Label | Description |
@@ -72,7 +72,7 @@
 <a name="protos.expert.ResolveConstResponse"></a>
 
 ### ResolveConstResponse
-
+Experimental. Currently unsupported.
 
 
 | Field | Type | Label | Description |
@@ -97,8 +97,8 @@
 
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
-| ExecuteCommandList | [CommandList](#protos.expert.CommandList) | [CommandResultList](#protos.expert.CommandResultList) |  |
-| ResolveConst | [ResolveConstRequest](#protos.expert.ResolveConstRequest) | [ResolveConstResponse](#protos.expert.ResolveConstResponse) |  |
+| ExecuteCommandList | [CommandList](#protos.expert.CommandList) | [CommandResultList](#protos.expert.CommandResultList) | Send a list of expert actions and facts (commands) to the AI Module. The list will be processed during the next AI tick for the specified player. If that does not occur in 5 seconds, an error code will be returned. |
+| ResolveConst | [ResolveConstRequest](#protos.expert.ResolveConstRequest) | [ResolveConstResponse](#protos.expert.ResolveConstResponse) | Experimental. Currently unsupported. |
 
  
 
