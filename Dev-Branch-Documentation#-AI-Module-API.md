@@ -9,14 +9,6 @@
   
     - [AIModuleAPI](#protos.AIModuleAPI)
   
-- [protos/expert/expert_api.proto](#protos/expert/expert_api.proto)
-    - [CommandList](#protos.expert.CommandList)
-    - [CommandResultList](#protos.expert.CommandResultList)
-    - [ResolveConstRequest](#protos.expert.ResolveConstRequest)
-    - [ResolveConstResponse](#protos.expert.ResolveConstResponse)
-  
-    - [ExpertAPI](#protos.expert.ExpertAPI)
-  
 - [Scalar Value Types](#scalar-value-types)
 
 
@@ -62,95 +54,6 @@
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
 | Unload | [UnloadRequest](#protos.UnloadRequest) | [UnloadReply](#protos.UnloadReply) |  |
-
- 
-
-
-
-<a name="protos/expert/expert_api.proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## protos/expert/expert_api.proto
-
-
-
-<a name="protos.expert.CommandList"></a>
-
-### CommandList
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| commands | [google.protobuf.Any](#google.protobuf.Any) | repeated |  |
-
-
-
-
-
-
-<a name="protos.expert.CommandResultList"></a>
-
-### CommandResultList
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| results | [google.protobuf.Any](#google.protobuf.Any) | repeated |  |
-
-
-
-
-
-
-<a name="protos.expert.ResolveConstRequest"></a>
-
-### ResolveConstRequest
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| constToResolve | [string](#string) |  |  |
-
-
-
-
-
-
-<a name="protos.expert.ResolveConstResponse"></a>
-
-### ResolveConstResponse
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| constValue | [int32](#int32) |  |  |
-
-
-
-
-
- 
-
- 
-
- 
-
-
-<a name="protos.expert.ExpertAPI"></a>
-
-### ExpertAPI
-
-
-| Method Name | Request Type | Response Type | Description |
-| ----------- | ------------ | ------------- | ------------|
-| ExecuteCommandList | [CommandList](#protos.expert.CommandList) | [CommandResultList](#protos.expert.CommandResultList) |  |
-| ResolveConst | [ResolveConstRequest](#protos.expert.ResolveConstRequest) | [ResolveConstResponse](#protos.expert.ResolveConstResponse) |  |
 
  
 
