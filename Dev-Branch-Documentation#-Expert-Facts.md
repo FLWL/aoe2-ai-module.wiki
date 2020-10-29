@@ -333,7 +333,7 @@
 <p align="right"><a href="#top">Top</a></p>
 
 ## protos/expert/fact/fact.proto
-Fact message and reply definitions for use with Expert API subsystem `ExecuteCommandList` call.
+Fact request and response definitions for use with Expert API subsystem `ExecuteCommandList` call.
 
 
 <a name="protos.expert.fact.AttackSoldierCount"></a>
@@ -349,7 +349,7 @@ Retrieve the amount of player&#39;s land military units designated as attackers
 <a name="protos.expert.fact.AttackSoldierCountResult"></a>
 
 ### AttackSoldierCountResult
-Reply for the `AttackSoldierCount` fact.
+Response for the `AttackSoldierCount` fact
 
 
 | Field | Type | Label | Description |
@@ -364,7 +364,7 @@ Reply for the `AttackSoldierCount` fact.
 <a name="protos.expert.fact.AttackWarboatCount"></a>
 
 ### AttackWarboatCount
-
+Retrieve the amount of player&#39;s naval military units designated as attackers
 
 
 
@@ -374,12 +374,12 @@ Reply for the `AttackSoldierCount` fact.
 <a name="protos.expert.fact.AttackWarboatCountResult"></a>
 
 ### AttackWarboatCountResult
-
+Response for the `AttackWarboatCount` fact
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [int32](#int32) |  |  |
+| result | [int32](#int32) |  | number of player&#39;s naval military units designated as attackers |
 
 
 
@@ -389,12 +389,12 @@ Reply for the `AttackSoldierCount` fact.
 <a name="protos.expert.fact.BuildingAvailable"></a>
 
 ### BuildingAvailable
-
+Check whether a building of certain type is available. This does not check if the player has the resources to build it
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| buildingType | [int32](#int32) |  | building type to check |
 
 
 
@@ -404,12 +404,12 @@ Reply for the `AttackSoldierCount` fact.
 <a name="protos.expert.fact.BuildingAvailableResult"></a>
 
 ### BuildingAvailableResult
-
+Response for the `BuildingAvailable` fact
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [bool](#bool) |  | whether the given building type is available |
 
 
 
