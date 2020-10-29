@@ -4425,7 +4425,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [int32](#int32) |  |  |
 
 
 
