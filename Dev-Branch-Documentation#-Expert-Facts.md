@@ -104,6 +104,8 @@
     - [FalseResult](#protos.expert.fact.FalseResult)
     - [FeCanBuildAtPoint](#protos.expert.fact.FeCanBuildAtPoint)
     - [FeCanBuildAtPointResult](#protos.expert.fact.FeCanBuildAtPointResult)
+    - [FeSubGameType](#protos.expert.fact.FeSubGameType)
+    - [FeSubGameTypeResult](#protos.expert.fact.FeSubGameTypeResult)
     - [FoodAmount](#protos.expert.fact.FoodAmount)
     - [FoodAmountResult](#protos.expert.fact.FoodAmountResult)
     - [GameTime](#protos.expert.fact.GameTime)
@@ -747,7 +749,6 @@ Response for the `BuildingAvailable` fact
 | ----- | ---- | ----- | ----------- |
 | perimeter | [int32](#int32) |  |  |
 | wallType | [int32](#int32) |  |  |
-| escrowFlag | [int32](#int32) |  |  |
 
 
 
@@ -1063,7 +1064,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersBuildingCount"></a>
 
 ### CcPlayersBuildingCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1078,7 +1079,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersBuildingCountResult"></a>
 
 ### CcPlayersBuildingCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1093,7 +1094,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersBuildingTypeCount"></a>
 
 ### CcPlayersBuildingTypeCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1109,7 +1110,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersBuildingTypeCountResult"></a>
 
 ### CcPlayersBuildingTypeCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1124,7 +1125,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersUnitCount"></a>
 
 ### CcPlayersUnitCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1139,7 +1140,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersUnitCountResult"></a>
 
 ### CcPlayersUnitCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1154,7 +1155,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersUnitTypeCount"></a>
 
 ### CcPlayersUnitTypeCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1170,7 +1171,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.CcPlayersUnitTypeCountResult"></a>
 
 ### CcPlayersUnitTypeCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -1560,7 +1561,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.EndingAge"></a>
 
 ### EndingAge
-
+Only available in DE.
 
 
 
@@ -1570,7 +1571,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.EndingAgeResult"></a>
 
 ### EndingAgeResult
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -1721,7 +1722,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.FeCanBuildAtPoint"></a>
 
 ### FeCanBuildAtPoint
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -1739,12 +1740,37 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.FeCanBuildAtPointResult"></a>
 
 ### FeCanBuildAtPointResult
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | result | [bool](#bool) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.FeSubGameType"></a>
+
+### FeSubGameType
+Only available in DE.
+
+
+
+
+
+
+<a name="protos.expert.fact.FeSubGameTypeResult"></a>
+
+### FeSubGameTypeResult
+Only available in DE.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [int32](#int32) |  |  |
 
 
 
@@ -3624,7 +3650,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpBuildingTypeInTown"></a>
 
 ### UpBuildingTypeInTown
-
+Type operator parameter is currently ignored in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -3914,7 +3940,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpGaiaTypeCount"></a>
 
 ### UpGaiaTypeCount
-
+Type operator parameter is currently ignored in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -3945,7 +3971,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpGaiaTypeCountTotal"></a>
 
 ### UpGaiaTypeCountTotal
-
+Type operator parameter is currently ignored in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -3976,7 +4002,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpGroupSize"></a>
 
 ### UpGroupSize
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -3992,7 +4018,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpGroupSizeResult"></a>
 
 ### UpGroupSizeResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4007,7 +4033,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpIdleUnitCount"></a>
 
 ### UpIdleUnitCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4022,7 +4048,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpIdleUnitCountResult"></a>
 
 ### UpIdleUnitCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4037,7 +4063,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectData"></a>
 
 ### UpObjectData
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4052,7 +4078,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectDataResult"></a>
 
 ### UpObjectDataResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4067,7 +4093,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTargetData"></a>
 
 ### UpObjectTargetData
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4082,7 +4108,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTargetDataResult"></a>
 
 ### UpObjectTargetDataResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4097,7 +4123,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTypeCount"></a>
 
 ### UpObjectTypeCount
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4113,7 +4139,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTypeCountResult"></a>
 
 ### UpObjectTypeCountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4128,7 +4154,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTypeCountTotal"></a>
 
 ### UpObjectTypeCountTotal
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4144,7 +4170,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpObjectTypeCountTotalResult"></a>
 
 ### UpObjectTypeCountTotalResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4159,7 +4185,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPathDistance"></a>
 
 ### UpPathDistance
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4175,7 +4201,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPathDistanceResult"></a>
 
 ### UpPathDistanceResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4190,7 +4216,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPendingObjects"></a>
 
 ### UpPendingObjects
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4206,7 +4232,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPendingObjectsResult"></a>
 
 ### UpPendingObjectsResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4344,7 +4370,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointDistance"></a>
 
 ### UpPointDistance
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4360,7 +4386,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointDistanceResult"></a>
 
 ### UpPointDistanceResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4375,7 +4401,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointElevation"></a>
 
 ### UpPointElevation
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4390,7 +4416,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointElevationResult"></a>
 
 ### UpPointElevationResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4405,7 +4431,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointExplored"></a>
 
 ### UpPointExplored
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4420,7 +4446,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointExploredResult"></a>
 
 ### UpPointExploredResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4435,7 +4461,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointTerrain"></a>
 
 ### UpPointTerrain
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4450,7 +4476,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointTerrainResult"></a>
 
 ### UpPointTerrainResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4465,7 +4491,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointZone"></a>
 
 ### UpPointZone
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4480,7 +4506,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpPointZoneResult"></a>
 
 ### UpPointZoneResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4495,7 +4521,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpProjectileDetected"></a>
 
 ### UpProjectileDetected
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4510,7 +4536,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpProjectileDetectedResult"></a>
 
 ### UpProjectileDetectedResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4525,7 +4551,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpProjectileTarget"></a>
 
 ### UpProjectileTarget
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4540,7 +4566,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpProjectileTargetResult"></a>
 
 ### UpProjectileTargetResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4555,7 +4581,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpRemainingBoarAmount"></a>
 
 ### UpRemainingBoarAmount
-
+Currently unimplemented in AoC version.
 
 
 
@@ -4565,7 +4591,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpRemainingBoarAmountResult"></a>
 
 ### UpRemainingBoarAmountResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4580,7 +4606,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpResearchStatus"></a>
 
 ### UpResearchStatus
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4596,7 +4622,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpResearchStatusResult"></a>
 
 ### UpResearchStatusResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4732,7 +4758,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpUnitTypeInTown"></a>
 
 ### UpUnitTypeInTown
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4748,7 +4774,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpUnitTypeInTownResult"></a>
 
 ### UpUnitTypeInTownResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4763,7 +4789,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpVillagerTypeInTown"></a>
 
 ### UpVillagerTypeInTown
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4779,7 +4805,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.UpVillagerTypeInTownResult"></a>
 
 ### UpVillagerTypeInTownResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4824,7 +4850,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.WallCompletedPercentage"></a>
 
 ### WallCompletedPercentage
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4839,7 +4865,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.WallCompletedPercentageResult"></a>
 
 ### WallCompletedPercentageResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4854,7 +4880,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.WallInvisiblePercentage"></a>
 
 ### WallInvisiblePercentage
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |
@@ -4869,7 +4895,7 @@ Response for the `BuildingAvailable` fact
 <a name="protos.expert.fact.WallInvisiblePercentageResult"></a>
 
 ### WallInvisiblePercentageResult
-
+Currently unimplemented in AoC version.
 
 
 | Field | Type | Label | Description |

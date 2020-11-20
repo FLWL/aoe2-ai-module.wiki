@@ -222,6 +222,8 @@
     - [UpGarrisonResult](#protos.expert.action.UpGarrisonResult)
     - [UpGatherInside](#protos.expert.action.UpGatherInside)
     - [UpGatherInsideResult](#protos.expert.action.UpGatherInsideResult)
+    - [UpGetAlliedTarget](#protos.expert.action.UpGetAlliedTarget)
+    - [UpGetAlliedTargetResult](#protos.expert.action.UpGetAlliedTargetResult)
     - [UpGetAttackerClass](#protos.expert.action.UpGetAttackerClass)
     - [UpGetAttackerClassResult](#protos.expert.action.UpGetAttackerClassResult)
     - [UpGetCostDelta](#protos.expert.action.UpGetCostDelta)
@@ -318,6 +320,8 @@
     - [UpModifyGroupFlagResult](#protos.expert.action.UpModifyGroupFlagResult)
     - [UpModifySn](#protos.expert.action.UpModifySn)
     - [UpModifySnResult](#protos.expert.action.UpModifySnResult)
+    - [UpOutOfSync](#protos.expert.action.UpOutOfSync)
+    - [UpOutOfSyncResult](#protos.expert.action.UpOutOfSyncResult)
     - [UpReleaseEscrow](#protos.expert.action.UpReleaseEscrow)
     - [UpReleaseEscrowResult](#protos.expert.action.UpReleaseEscrowResult)
     - [UpRemoveObjects](#protos.expert.action.UpRemoveObjects)
@@ -662,7 +666,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.ChatDebug"></a>
 
 ### ChatDebug
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -677,7 +681,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.ChatDebugResult"></a>
 
 ### ChatDebugResult
-
+Only available in DE.
 
 
 
@@ -1362,7 +1366,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.FeBreakPoint"></a>
 
 ### FeBreakPoint
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -1380,7 +1384,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.FeBreakPointResult"></a>
 
 ### FeBreakPointResult
-
+Only available in DE.
 
 
 
@@ -1841,7 +1845,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.SkyboxClearSignal"></a>
 
 ### SkyboxClearSignal
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -1856,7 +1860,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.SkyboxClearSignalResult"></a>
 
 ### SkyboxClearSignalResult
-
+Only available in DE.
 
 
 
@@ -1866,7 +1870,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.SkyboxSetNameMode"></a>
 
 ### SkyboxSetNameMode
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -1881,7 +1885,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.SkyboxSetNameModeResult"></a>
 
 ### SkyboxSetNameModeResult
-
+Only available in DE.
 
 
 
@@ -2438,7 +2442,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpChatDataToAllUsingId"></a>
 
 ### UpChatDataToAllUsingId
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -2455,7 +2459,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpChatDataToAllUsingIdResult"></a>
 
 ### UpChatDataToAllUsingIdResult
-
+Only available in DE.
 
 
 
@@ -2493,7 +2497,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpChatDataToPlayerUsingId"></a>
 
 ### UpChatDataToPlayerUsingId
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -2511,7 +2515,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpChatDataToPlayerUsingIdResult"></a>
 
 ### UpChatDataToPlayerUsingIdResult
-
+Only available in DE.
 
 
 
@@ -3288,6 +3292,32 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 
 
+<a name="protos.expert.action.UpGetAlliedTarget"></a>
+
+### UpGetAlliedTarget
+Only available in AoC.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.action.UpGetAlliedTargetResult"></a>
+
+### UpGetAlliedTargetResult
+Only available in AoC.
+
+
+
+
+
+
 <a name="protos.expert.action.UpGetAttackerClass"></a>
 
 ### UpGetAttackerClass
@@ -3558,7 +3588,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetGuardState"></a>
 
 ### UpGetGuardState
-
+Only available in AoC.
 
 
 | Field | Type | Label | Description |
@@ -3573,7 +3603,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetGuardStateResult"></a>
 
 ### UpGetGuardStateResult
-
+Only available in AoC.
 
 
 
@@ -4188,7 +4218,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetTreatyData"></a>
 
 ### UpGetTreatyData
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -4203,7 +4233,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetTreatyDataResult"></a>
 
 ### UpGetTreatyDataResult
-
+Only available in DE.
 
 
 
@@ -4213,7 +4243,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetUpgradeId"></a>
 
 ### UpGetUpgradeId
-
+Only available in AoC.
 
 
 | Field | Type | Label | Description |
@@ -4231,7 +4261,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpGetUpgradeIdResult"></a>
 
 ### UpGetUpgradeIdResult
-
+Only available in AoC.
 
 
 
@@ -4607,6 +4637,26 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 ### UpModifySnResult
 
+
+
+
+
+
+
+<a name="protos.expert.action.UpOutOfSync"></a>
+
+### UpOutOfSync
+Only available in AoC.
+
+
+
+
+
+
+<a name="protos.expert.action.UpOutOfSyncResult"></a>
+
+### UpOutOfSyncResult
+Only available in AoC.
 
 
 
@@ -5760,7 +5810,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpTestharnessReport"></a>
 
 ### UpTestharnessReport
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -5777,7 +5827,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpTestharnessReportResult"></a>
 
 ### UpTestharnessReportResult
-
+Only available in DE.
 
 
 
@@ -5787,7 +5837,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpTestharnessTest"></a>
 
 ### UpTestharnessTest
-
+Only available in DE.
 
 
 | Field | Type | Label | Description |
@@ -5805,7 +5855,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 <a name="protos.expert.action.UpTestharnessTestResult"></a>
 
 ### UpTestharnessTestResult
-
+Only available in DE.
 
 
 
