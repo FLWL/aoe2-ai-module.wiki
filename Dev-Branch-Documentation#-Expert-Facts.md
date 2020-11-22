@@ -4002,7 +4002,7 @@ Type operator parameter is currently ignored in AoC version.
 <a name="protos.expert.fact.UpGroupSize"></a>
 
 ### UpGroupSize
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4018,7 +4018,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpGroupSizeResult"></a>
 
 ### UpGroupSizeResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4033,7 +4033,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpIdleUnitCount"></a>
 
 ### UpIdleUnitCount
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4048,7 +4048,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpIdleUnitCountResult"></a>
 
 ### UpIdleUnitCountResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4063,7 +4063,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectData"></a>
 
 ### UpObjectData
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4078,7 +4078,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectDataResult"></a>
 
 ### UpObjectDataResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4093,7 +4093,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTargetData"></a>
 
 ### UpObjectTargetData
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4108,7 +4108,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTargetDataResult"></a>
 
 ### UpObjectTargetDataResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4123,7 +4123,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTypeCount"></a>
 
 ### UpObjectTypeCount
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4139,7 +4139,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTypeCountResult"></a>
 
 ### UpObjectTypeCountResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4154,7 +4154,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTypeCountTotal"></a>
 
 ### UpObjectTypeCountTotal
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4170,7 +4170,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpObjectTypeCountTotalResult"></a>
 
 ### UpObjectTypeCountTotalResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4185,7 +4185,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPathDistance"></a>
 
 ### UpPathDistance
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4201,7 +4201,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPathDistanceResult"></a>
 
 ### UpPathDistanceResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4216,7 +4216,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPendingObjects"></a>
 
 ### UpPendingObjects
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4232,7 +4232,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPendingObjectsResult"></a>
 
 ### UpPendingObjectsResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4370,7 +4370,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointDistance"></a>
 
 ### UpPointDistance
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4386,7 +4386,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointDistanceResult"></a>
 
 ### UpPointDistanceResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4401,7 +4401,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointElevation"></a>
 
 ### UpPointElevation
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4416,7 +4416,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointElevationResult"></a>
 
 ### UpPointElevationResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4431,7 +4431,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointExplored"></a>
 
 ### UpPointExplored
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4446,7 +4446,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointExploredResult"></a>
 
 ### UpPointExploredResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4461,7 +4461,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointTerrain"></a>
 
 ### UpPointTerrain
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4476,7 +4476,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointTerrainResult"></a>
 
 ### UpPointTerrainResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4491,7 +4491,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointZone"></a>
 
 ### UpPointZone
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4506,7 +4506,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpPointZoneResult"></a>
 
 ### UpPointZoneResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4521,7 +4521,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpProjectileDetected"></a>
 
 ### UpProjectileDetected
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4536,7 +4536,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpProjectileDetectedResult"></a>
 
 ### UpProjectileDetectedResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4551,7 +4551,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpProjectileTarget"></a>
 
 ### UpProjectileTarget
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4566,7 +4566,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpProjectileTargetResult"></a>
 
 ### UpProjectileTargetResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4581,7 +4581,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpRemainingBoarAmount"></a>
 
 ### UpRemainingBoarAmount
-Currently unimplemented in AoC version.
+
 
 
 
@@ -4591,7 +4591,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpRemainingBoarAmountResult"></a>
 
 ### UpRemainingBoarAmountResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4606,7 +4606,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpResearchStatus"></a>
 
 ### UpResearchStatus
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4622,7 +4622,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpResearchStatusResult"></a>
 
 ### UpResearchStatusResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4758,7 +4758,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpUnitTypeInTown"></a>
 
 ### UpUnitTypeInTown
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4774,7 +4774,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpUnitTypeInTownResult"></a>
 
 ### UpUnitTypeInTownResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4789,7 +4789,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpVillagerTypeInTown"></a>
 
 ### UpVillagerTypeInTown
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
@@ -4805,7 +4805,7 @@ Currently unimplemented in AoC version.
 <a name="protos.expert.fact.UpVillagerTypeInTownResult"></a>
 
 ### UpVillagerTypeInTownResult
-Currently unimplemented in AoC version.
+
 
 
 | Field | Type | Label | Description |
