@@ -442,8 +442,8 @@ Reset a flag associated with an event such as a trigger so it could be used agai
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| eventType | [int32](#int32) |  | type of event, such as a trigger |
-| id | [int32](#int32) |  | id of the event whose flag to reset |
+| inConstEventType | [int32](#int32) |  | type of event, such as a trigger |
+| inConstEventId | [int32](#int32) |  | id of the event whose flag to reset |
 
 
 
@@ -468,8 +468,8 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| tauntId | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstTauntId | [int32](#int32) |  |  |
 
 
 
@@ -514,7 +514,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -529,7 +529,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -554,7 +554,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -577,11 +577,6 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 
 
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| success | [bool](#bool) |  |  |
-
-
 
 
 
@@ -594,8 +589,8 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
-| wallType | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
+| inConstWallId | [int32](#int32) |  |  |
 
 
 
@@ -620,7 +615,7 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -645,8 +640,8 @@ Reply for the `AcknowledgeEvent` action. No information is returned.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
-| amount | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -671,7 +666,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -696,7 +691,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -721,7 +716,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -746,7 +741,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringId | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -771,8 +766,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringIdStart | [int32](#int32) |  |  |
-| stringIdRange | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -797,7 +792,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -822,7 +817,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringId | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -847,8 +842,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringIdStart | [int32](#int32) |  |  |
-| stringIdRange | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -873,7 +868,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -898,7 +893,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringId | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -923,8 +918,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringIdStart | [int32](#int32) |  |  |
-| stringIdRange | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -949,7 +944,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -974,7 +969,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringId | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -999,8 +994,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringIdStart | [int32](#int32) |  |  |
-| stringIdRange | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1025,8 +1020,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| text | [string](#string) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -1051,8 +1046,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| stringId | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -1077,9 +1072,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| stringIdStart | [int32](#int32) |  |  |
-| stringIdRange | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1104,7 +1099,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| traceNumber | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1129,8 +1124,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| resourceType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -1155,7 +1150,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -1180,7 +1175,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -1205,7 +1200,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| groupId | [int32](#int32) |  |  |
+| inConstRuleGroupId | [int32](#int32) |  |  |
 
 
 
@@ -1250,7 +1245,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| timerId | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
 
 
 
@@ -1295,7 +1290,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| groupId | [int32](#int32) |  |  |
+| inConstRuleGroupId | [int32](#int32) |  |  |
 
 
 
@@ -1320,8 +1315,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| timerId | [int32](#int32) |  |  |
-| timeInterval | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1346,7 +1341,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -1399,7 +1394,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| range | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1424,7 +1419,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| text | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -1449,7 +1444,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| traceNumber | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1474,7 +1469,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -1499,7 +1494,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -1544,7 +1539,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -1569,7 +1564,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| email | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -1594,7 +1589,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| name | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -1619,7 +1614,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| version | [string](#string) |  |  |
+| inTextString | [string](#string) |  |  |
 
 
 
@@ -1644,8 +1639,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| difficultyParameter | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstDiffParameterId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1670,7 +1665,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| doctrine | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1695,8 +1690,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
-| percentage | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1721,8 +1716,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1747,8 +1742,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
-| goal | [int32](#int32) |  |  |
+| inConstGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1773,7 +1768,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| signalId | [int32](#int32) |  |  |
+| inConstSignalId | [int32](#int32) |  |  |
 
 
 
@@ -1798,8 +1793,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| stance | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstESPlayerStance | [int32](#int32) |  |  |
 
 
 
@@ -1824,8 +1819,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| strategicNumber | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstSnId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1920,7 +1915,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| tauntNumber | [int32](#int32) |  |  |
+| inConstTauntId | [int32](#int32) |  |  |
 
 
 
@@ -1945,8 +1940,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| tauntIdStart | [int32](#int32) |  |  |
-| tauntIdRange | [int32](#int32) |  |  |
+| inConstTauntId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1971,7 +1966,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -2001,9 +1996,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| resourceType | [int32](#int32) |  |  |
-| tributeAmount | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -2028,9 +2023,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| opValue | [int32](#int32) |  |  |
+| inGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2055,9 +2051,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| opId | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
+| inConstId | [int32](#int32) |  |  |
+| inGoalId | [int32](#int32) |  |  |
+| inSnId | [int32](#int32) |  |  |
 
 
 
@@ -2068,11 +2065,6 @@ Only available in DE.
 
 ### UpAddObjectByIdResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [int32](#int32) |  |  |
 
 
 
@@ -2087,10 +2079,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2115,10 +2109,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inGoalPoint1 | [int32](#int32) |  |  |
+| inGoalPoint2 | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -2143,10 +2138,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| techId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
+| inGoalTechId | [int32](#int32) |  |  |
+| inSnTechId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2171,10 +2168,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2199,8 +2198,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
+| inGoalPoint1 | [int32](#int32) |  |  |
+| inGoalPoint2 | [int32](#int32) |  |  |
 
 
 
@@ -2225,10 +2224,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| precise | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| border | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstPrecise | [int32](#int32) |  |  |
+| inConstBorder | [int32](#int32) |  |  |
+| inGoalBorder | [int32](#int32) |  |  |
+| inSnBorder | [int32](#int32) |  |  |
 
 
 
@@ -2253,10 +2253,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| placementType | [int32](#int32) |  |  |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inConstPlacementType | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -2271,10 +2272,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inGoalPoint1 | [int32](#int32) |  |  |
+| inGoalPoint2 | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -2285,11 +2287,6 @@ Only available in DE.
 
 ### UpBuildLineResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -2314,10 +2311,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
+| inGoalResourceAmount | [int32](#int32) |  |  |
+| inSnResourceAmount | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2342,10 +2341,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
+| inGoalResourceAmount | [int32](#int32) |  |  |
+| inSnResourceAmount | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2370,7 +2371,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| code | [string](#string) |  |  |
+| inTextCode | [string](#string) |  |  |
 
 
 
@@ -2395,7 +2396,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| newName | [string](#string) |  |  |
+| inTextNewName | [string](#string) |  |  |
 
 
 
@@ -2420,9 +2421,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| format | [string](#string) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inTextFormattedString | [string](#string) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2448,7 +2450,7 @@ Only available in DE.
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | param1 | [int32](#int32) |  |  |
-| stringId | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
 | param3 | [int32](#int32) |  |  |
 
 
@@ -2474,10 +2476,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| format | [string](#string) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inTextFormattedString | [string](#string) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2502,8 +2505,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| stringId | [int32](#int32) |  |  |
-| playerId | [int32](#int32) |  |  |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
 | param3 | [int32](#int32) |  |  |
 | param4 | [int32](#int32) |  |  |
 
@@ -2530,9 +2533,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| format | [string](#string) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inTextFormattedString | [string](#string) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2557,9 +2561,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
-| objectData | [int32](#int32) |  |  |
-| searchOrder | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+| inConstSearchOrder | [int32](#int32) |  |  |
 
 
 
@@ -2584,8 +2588,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
+| outGoalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -2610,10 +2614,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalIndex | [int32](#int32) |  |  |
-| goalCount | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
+| inGoalIndex | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
 
 
 
@@ -2638,10 +2643,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| tiles | [int32](#int32) |  |  |
+| ioGoalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstTiles | [int32](#int32) |  |  |
+| inGoalTiles | [int32](#int32) |  |  |
+| inSnTiles | [int32](#int32) |  |  |
 
 
 
@@ -2666,8 +2672,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2692,7 +2699,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| idleType | [int32](#int32) |  |  |
+| inConstIdleType | [int32](#int32) |  |  |
 
 
 
@@ -2717,10 +2724,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| hitpoints | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
+| inConstHitPoints | [int32](#int32) |  |  |
+| inGoalHitPoints | [int32](#int32) |  |  |
+| inSnHitPoints | [int32](#int32) |  |  |
 
 
 
@@ -2745,7 +2754,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| groupType | [int32](#int32) |  |  |
+| inConstGroupType | [int32](#int32) |  |  |
 
 
 
@@ -2770,9 +2779,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resource | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -2797,10 +2807,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| minDistance | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| maxDistance | [int32](#int32) |  |  |
+| inConstMinDistance | [int32](#int32) |  |  |
+| inGoalMinDistance | [int32](#int32) |  |  |
+| inSnMinDistance | [int32](#int32) |  |  |
+| inConstMaxDistance | [int32](#int32) |  |  |
+| inGoalMaxDistance | [int32](#int32) |  |  |
+| inSnMaxDistance | [int32](#int32) |  |  |
 
 
 
@@ -2825,10 +2837,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| cmdId | [int32](#int32) |  |  |
-| actionId | [int32](#int32) |  |  |
-| orderId | [int32](#int32) |  |  |
-| classId | [int32](#int32) |  |  |
+| inConstCmdId | [int32](#int32) |  |  |
+| inConstActionId | [int32](#int32) |  |  |
+| inConstOrderId | [int32](#int32) |  |  |
+| inConstClassId | [int32](#int32) |  |  |
 
 
 
@@ -2853,10 +2865,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| minGarrison | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| maxGarrison | [int32](#int32) |  |  |
+| inConstMinGarrison | [int32](#int32) |  |  |
+| inGoalMinGarrison | [int32](#int32) |  |  |
+| inSnMinGarrison | [int32](#int32) |  |  |
+| inConstMaxGarrison | [int32](#int32) |  |  |
+| inGoalMaxGarrison | [int32](#int32) |  |  |
+| inSnMaxGarrison | [int32](#int32) |  |  |
 
 
 
@@ -2881,10 +2895,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| cmdId | [int32](#int32) |  |  |
-| actionId | [int32](#int32) |  |  |
-| orderId | [int32](#int32) |  |  |
-| onMainland | [int32](#int32) |  |  |
+| inConstCmdId | [int32](#int32) |  |  |
+| inConstActionId | [int32](#int32) |  |  |
+| inConstOrderId | [int32](#int32) |  |  |
+| inConstOnMainland | [int32](#int32) |  |  |
 
 
 
@@ -2909,10 +2923,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| minGarrison | [int32](#int32) |  |  |
-| maxGarrison | [int32](#int32) |  |  |
-| minDistance | [int32](#int32) |  |  |
-| maxDistance | [int32](#int32) |  |  |
+| inConstMinGarrison | [int32](#int32) |  |  |
+| inConstMaxGarrison | [int32](#int32) |  |  |
+| inConstMinDistance | [int32](#int32) |  |  |
+| inConstMaxDistance | [int32](#int32) |  |  |
 
 
 
@@ -2937,10 +2951,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| objectStatus | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| objectList | [int32](#int32) |  |  |
+| inConstObjectStatus | [int32](#int32) |  |  |
+| inGoalObjectStatus | [int32](#int32) |  |  |
+| inSnObjectStatus | [int32](#int32) |  |  |
+| inConstObjectList | [int32](#int32) |  |  |
+| inGoalObjectList | [int32](#int32) |  |  |
+| inSnObjectList | [int32](#int32) |  |  |
 
 
 
@@ -2965,7 +2981,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| outGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -2990,10 +3006,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -3004,11 +3022,6 @@ Only available in DE.
 
 ### UpFindLocalResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3023,9 +3036,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerStance | [int32](#int32) |  |  |
-| findPlayerMethod | [int32](#int32) |  |  |
-| goalPlayerId | [int32](#int32) |  |  |
+| inConstPlayerStance | [int32](#int32) |  |  |
+| inConstFindPlayerMethod | [int32](#int32) |  |  |
+| ioGoalPlayerId | [int32](#int32) |  |  |
 
 
 
@@ -3050,9 +3063,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerStance | [int32](#int32) |  |  |
-| findPlayerMethod | [int32](#int32) |  |  |
-| goalPlayerId | [int32](#int32) |  |  |
+| inConstPlayerStance | [int32](#int32) |  |  |
+| inConstFindPlayerMethod | [int32](#int32) |  |  |
+| outGoalPlayerId | [int32](#int32) |  |  |
 
 
 
@@ -3067,8 +3080,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| goalPoint | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| outGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -3103,10 +3116,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -3131,10 +3146,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| resource | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inGoalResource | [int32](#int32) |  |  |
+| inSnResource | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -3159,10 +3176,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -3173,11 +3192,6 @@ Only available in DE.
 
 ### UpFindStatusLocalResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3192,10 +3206,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalCount | [int32](#int32) |  |  |
+| inSnCount | [int32](#int32) |  |  |
 
 
 
@@ -3206,11 +3222,6 @@ Only available in DE.
 
 ### UpFindStatusRemoteResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3245,9 +3256,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -3272,10 +3284,12 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| state | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
+| inConstState | [int32](#int32) |  |  |
+| inGoalState | [int32](#int32) |  |  |
+| inSnState | [int32](#int32) |  |  |
 
 
 
@@ -3326,7 +3340,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalSourceClass | [int32](#int32) |  |  |
+| outGoalSourceClass | [int32](#int32) |  |  |
 
 
 
@@ -3351,7 +3365,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
+| outGoalId | [int32](#int32) |  |  |
 
 
 
@@ -3376,9 +3390,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| eventId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstEventId | [int32](#int32) |  |  |
+| inGoalEventId | [int32](#int32) |  |  |
+| inSnEventId | [int32](#int32) |  |  |
+| outGoalValue | [int32](#int32) |  |  |
 
 
 
@@ -3403,9 +3418,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| factId | [int32](#int32) |  |  |
-| factParam | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3420,10 +3435,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3434,11 +3449,6 @@ Only available in AoC.
 
 ### UpGetFactMaxResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3453,10 +3463,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3469,11 +3479,6 @@ Only available in AoC.
 
 
 
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
-
-
 
 
 
@@ -3482,11 +3487,6 @@ Only available in AoC.
 
 ### UpGetFactResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3501,10 +3501,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3515,11 +3515,6 @@ Only available in AoC.
 
 ### UpGetFactSumResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3534,9 +3529,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3547,11 +3542,6 @@ Only available in AoC.
 
 ### UpGetFocusFactResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3566,9 +3556,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
-| goalSize | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
+| outGoalSize | [int32](#int32) |  |  |
 
 
 
@@ -3593,7 +3584,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalState | [int32](#int32) |  |  |
+| outGoalState | [int32](#int32) |  |  |
 
 
 
@@ -3618,9 +3609,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstGoalId | [int32](#int32) |  |  |
+| inGoalGoalId | [int32](#int32) |  |  |
+| inSnGoalId | [int32](#int32) |  |  |
+| outGoalValue | [int32](#int32) |  |  |
 
 
 
@@ -3645,8 +3637,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectData | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3657,11 +3649,6 @@ Only available in AoC.
 
 ### UpGetObjectDataResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3676,8 +3663,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectData | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3688,11 +3675,6 @@ Only available in AoC.
 
 ### UpGetObjectTargetDataResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3707,10 +3689,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectTypeId | [int32](#int32) |  |  |
-| objectData | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inConstTypeId | [int32](#int32) |  |  |
+| inGoalTypeId | [int32](#int32) |  |  |
+| inSnTypeId | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3735,9 +3718,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| strict | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstStrict | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3762,8 +3745,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| goalColorId | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| outGoalColorId | [int32](#int32) |  |  |
 
 
 
@@ -3788,10 +3771,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3816,8 +3799,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| positionType | [int32](#int32) |  |  |
-| goalPoint | [int32](#int32) |  |  |
+| inConstPositionType | [int32](#int32) |  |  |
+| outGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -3832,10 +3815,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| outGoalGoalId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 
@@ -3846,11 +3830,6 @@ Only available in AoC.
 
 ### UpGetPointContainsResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -3865,9 +3844,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| goalDistance | [int32](#int32) |  |  |
+| inGoalPoint1 | [int32](#int32) |  |  |
+| inGoalPoint2 | [int32](#int32) |  |  |
+| outGoalDistance | [int32](#int32) |  |  |
 
 
 
@@ -3892,8 +3871,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3928,8 +3907,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| goalTerrain | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| outGoalTerrain | [int32](#int32) |  |  |
 
 
 
@@ -3954,8 +3933,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -3980,8 +3959,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalStart | [int32](#int32) |  |  |
-| goalTime | [int32](#int32) |  |  |
+| inGoalStart | [int32](#int32) |  |  |
+| outGoalTime | [int32](#int32) |  |  |
 
 
 
@@ -4006,8 +3985,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| projectileType | [int32](#int32) |  |  |
-| goalPlayerId | [int32](#int32) |  |  |
+| inConstProjectileType | [int32](#int32) |  |  |
+| outGoalPlayerId | [int32](#int32) |  |  |
 
 
 
@@ -4032,7 +4011,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalRuleId | [int32](#int32) |  |  |
+| outGoalRuleId | [int32](#int32) |  |  |
 
 
 
@@ -4057,7 +4036,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalState | [int32](#int32) |  |  |
+| outGoalState | [int32](#int32) |  |  |
 
 
 
@@ -4082,9 +4061,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| sharedGoalId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstSharedGoalId | [int32](#int32) |  |  |
+| inGoalSharedGoalId | [int32](#int32) |  |  |
+| inSnSharedGoalId | [int32](#int32) |  |  |
+| outGoalValue | [int32](#int32) |  |  |
 
 
 
@@ -4109,9 +4089,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| signalId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstSignalId | [int32](#int32) |  |  |
+| inGoalSignalId | [int32](#int32) |  |  |
+| inSnSignalId | [int32](#int32) |  |  |
+| outGoalValue | [int32](#int32) |  |  |
 
 
 
@@ -4136,9 +4117,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| factId | [int32](#int32) |  |  |
-| param | [int32](#int32) |  |  |
-| goalData | [int32](#int32) |  |  |
+| inConstFactId | [int32](#int32) |  |  |
+| inConstParam | [int32](#int32) |  |  |
+| outGoalData | [int32](#int32) |  |  |
 
 
 
@@ -4149,11 +4130,6 @@ Only available in AoC.
 
 ### UpGetTargetFactResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -4168,10 +4144,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalElapsedTime | [int32](#int32) |  |  |
-| goalPlayerId | [int32](#int32) |  |  |
-| goalSourceClass | [int32](#int32) |  |  |
-| goalTargetClass | [int32](#int32) |  |  |
+| outGoalElapsedTime | [int32](#int32) |  |  |
+| outGoalPlayerId | [int32](#int32) |  |  |
+| outGoalSourceClass | [int32](#int32) |  |  |
+| outGoalTargetClass | [int32](#int32) |  |  |
 
 
 
@@ -4196,9 +4172,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| timerId | [int32](#int32) |  |  |
-| goalValue | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
+| inGoalTimerId | [int32](#int32) |  |  |
+| inSnTimerId | [int32](#int32) |  |  |
+| outGoalValue | [int32](#int32) |  |  |
 
 
 
@@ -4248,10 +4225,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| count | [int32](#int32) |  |  |
-| goalTypeId | [int32](#int32) |  |  |
-| goalUpgradeId | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstCount | [int32](#int32) |  |  |
+| inGoalTypeId | [int32](#int32) |  |  |
+| outGoalUpgradeId | [int32](#int32) |  |  |
 
 
 
@@ -4276,9 +4253,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPlayerId | [int32](#int32) |  |  |
-| goalType | [int32](#int32) |  |  |
-| goalTime | [int32](#int32) |  |  |
+| outGoalPlayerId | [int32](#int32) |  |  |
+| outGoalType | [int32](#int32) |  |  |
+| outGoalTime | [int32](#int32) |  |  |
 
 
 
@@ -4303,7 +4280,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalLimit | [int32](#int32) |  |  |
+| outGoalLimit | [int32](#int32) |  |  |
 
 
 
@@ -4328,9 +4305,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -4355,8 +4333,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| ruleId | [int32](#int32) |  |  |
+| inConstRuleId | [int32](#int32) |  |  |
+| inGoalRuleId | [int32](#int32) |  |  |
+| inSnRuleId | [int32](#int32) |  |  |
 
 
 
@@ -4381,8 +4360,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| ruleDelta | [int32](#int32) |  |  |
+| inConstRuleDelta | [int32](#int32) |  |  |
+| inGoalRuleDelta | [int32](#int32) |  |  |
+| inSnRuleDelta | [int32](#int32) |  |  |
 
 
 
@@ -4407,7 +4387,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| ruleDelta | [int32](#int32) |  |  |
+| inConstRuleDelta | [int32](#int32) |  |  |
 
 
 
@@ -4432,10 +4412,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| percent | [int32](#int32) |  |  |
+| ioGoalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstPercent | [int32](#int32) |  |  |
+| inGoalPercent | [int32](#int32) |  |  |
+| inSnPercent | [int32](#int32) |  |  |
 
 
 
@@ -4460,10 +4441,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| tiles | [int32](#int32) |  |  |
+| ioGoalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstTiles | [int32](#int32) |  |  |
+| inGoalTiles | [int32](#int32) |  |  |
+| inSnTiles | [int32](#int32) |  |  |
 
 
 
@@ -4488,10 +4470,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| plain | [int32](#int32) |  |  |
-| format | [string](#string) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstPlain | [int32](#int32) |  |  |
+| inTextFormattedString | [string](#string) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -4516,9 +4499,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resource | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 | mathOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inOpValue | [int32](#int32) |  |  |
 
 
 
@@ -4543,9 +4526,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
+| ioGoalId | [int32](#int32) |  |  |
 | mathOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inOpFlag | [int32](#int32) |  |  |
 
 
 
@@ -4570,9 +4553,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
+| ioGoalId | [int32](#int32) |  |  |
 | mathOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inOpValue | [int32](#int32) |  |  |
 
 
 
@@ -4597,9 +4580,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| on | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
+| inConstOn | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
 
 
 
@@ -4624,9 +4608,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| snId | [int32](#int32) |  |  |
+| ioSnId | [int32](#int32) |  |  |
 | mathOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inOpValue | [int32](#int32) |  |  |
 
 
 
@@ -4691,10 +4675,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
-| objectData | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -4719,8 +4704,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -4745,9 +4731,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| techId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
+| inGoalTechId | [int32](#int32) |  |  |
+| inSnTechId | [int32](#int32) |  |  |
 
 
 
@@ -4792,9 +4779,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| preserveResearch | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inConstPreserveResearch | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -4819,7 +4807,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
+| outGoalId | [int32](#int32) |  |  |
 
 
 
@@ -4864,8 +4852,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
 
 
 
@@ -4890,8 +4879,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -4936,10 +4926,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| localIndex | [int32](#int32) |  |  |
-| localList | [int32](#int32) |  |  |
-| remoteIndex | [int32](#int32) |  |  |
-| remoteList | [int32](#int32) |  |  |
+| inConstLocalIndex | [int32](#int32) |  |  |
+| inConstLocalList | [int32](#int32) |  |  |
+| inConstRemoteIndex | [int32](#int32) |  |  |
+| inConstRemoteList | [int32](#int32) |  |  |
 
 
 
@@ -4964,8 +4954,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| priorityType | [int32](#int32) |  |  |
-| mode | [int32](#int32) |  |  |
+| inConstPriorityType | [int32](#int32) |  |  |
+| inConstMode | [int32](#int32) |  |  |
 
 
 
@@ -4990,8 +4980,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -5016,9 +5007,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resource | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5063,9 +5055,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -5090,10 +5083,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
+| inGoalResourceAmount | [int32](#int32) |  |  |
+| inSnResourceAmount | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5118,7 +5113,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -5143,8 +5138,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| groupType | [int32](#int32) |  |  |
-| positionType | [int32](#int32) |  |  |
+| inConstGroupType | [int32](#int32) |  |  |
+| inConstScoutMethod | [int32](#int32) |  |  |
 
 
 
@@ -5169,9 +5164,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| attackStance | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inConstAttackStance | [int32](#int32) |  |  |
+| inGoalAttackStance | [int32](#int32) |  |  |
+| inSnAttackStance | [int32](#int32) |  |  |
 
 
 
@@ -5196,10 +5192,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5224,10 +5222,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| eventId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstEventId | [int32](#int32) |  |  |
+| inGoalEventId | [int32](#int32) |  |  |
+| inSnEventId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5252,9 +5252,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
 
 
 
@@ -5279,10 +5280,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstGoalId | [int32](#int32) |  |  |
+| inGoalGoalId | [int32](#int32) |  |  |
+| inSnGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5307,10 +5310,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5335,10 +5340,11 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerAlly | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inPlayerAllyPlayer | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5363,7 +5369,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -5388,10 +5394,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| sharedGoalId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstSharedGoalId | [int32](#int32) |  |  |
+| inGoalSharedGoalId | [int32](#int32) |  |  |
+| inSnSharedGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5416,10 +5424,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| signalId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstSignalId | [int32](#int32) |  |  |
+| inGoalSignalId | [int32](#int32) |  |  |
+| inSnSignalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5444,8 +5454,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| id | [int32](#int32) |  |  |
+| inConstId | [int32](#int32) |  |  |
+| inGoalId | [int32](#int32) |  |  |
+| inSnId | [int32](#int32) |  |  |
 
 
 
@@ -5456,11 +5467,6 @@ Only available in AoC.
 
 ### UpSetTargetByIdResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -5475,9 +5481,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| index | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
+| inConstIndex | [int32](#int32) |  |  |
+| inGoalIndex | [int32](#int32) |  |  |
+| inSnIndex | [int32](#int32) |  |  |
 
 
 
@@ -5488,11 +5495,6 @@ Only available in AoC.
 
 ### UpSetTargetObjectResult
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
 
 
 
@@ -5507,7 +5509,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -5532,10 +5534,12 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp1 | [int32](#int32) |  |  |
-| timerId | [int32](#int32) |  |  |
-| typeOp2 | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
+| inGoalTimerId | [int32](#int32) |  |  |
+| inSnTimerId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5560,8 +5564,8 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resetCost | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
+| inConstResetCost | [int32](#int32) |  |  |
+| ioGoalId | [int32](#int32) |  |  |
 
 
 
@@ -5586,7 +5590,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| extension | [int32](#int32) |  |  |
+| inConstExtension | [int32](#int32) |  |  |
 
 
 
@@ -5631,7 +5635,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -5656,7 +5660,7 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -5681,8 +5685,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| techId | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
+| inGoalTechId | [int32](#int32) |  |  |
+| inSnTechId | [int32](#int32) |  |  |
 
 
 
@@ -5707,8 +5712,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| languageId | [int32](#int32) |  |  |
+| inConstLanguageId | [int32](#int32) |  |  |
+| inGoalLanguageId | [int32](#int32) |  |  |
+| inSnLanguageId | [int32](#int32) |  |  |
 
 
 
@@ -5733,8 +5739,9 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectTypeId | [int32](#int32) |  |  |
+| inConstTypeId | [int32](#int32) |  |  |
+| inGoalTypeId | [int32](#int32) |  |  |
+| inSnTypeId | [int32](#int32) |  |  |
 
 
 
@@ -5759,10 +5766,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| target | [int32](#int32) |  |  |
-| action | [int32](#int32) |  |  |
-| formation | [int32](#int32) |  |  |
-| attackStance | [int32](#int32) |  |  |
+| inConstTarget | [int32](#int32) |  |  |
+| inConstTargetAction | [int32](#int32) |  |  |
+| inConstFormation | [int32](#int32) |  |  |
+| inConstAttackStance | [int32](#int32) |  |  |
 
 
 
@@ -5787,10 +5794,10 @@ Only available in AoC.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| action | [int32](#int32) |  |  |
-| formation | [int32](#int32) |  |  |
-| attackStance | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstTargetAction | [int32](#int32) |  |  |
+| inConstFormation | [int32](#int32) |  |  |
+| inConstAttackStance | [int32](#int32) |  |  |
 
 
 
@@ -5870,9 +5877,10 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -5897,10 +5905,11 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 
 
 
@@ -5925,8 +5934,9 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 

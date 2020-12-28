@@ -4,6 +4,8 @@
 ## Table of Contents
 
 - [protos/ai_module_api.proto](#protos/ai_module_api.proto)
+    - [GetGameDataFilePathReply](#protos.GetGameDataFilePathReply)
+    - [GetGameDataFilePathRequest](#protos.GetGameDataFilePathRequest)
     - [IsMatchInProgressReply](#protos.IsMatchInProgressReply)
     - [IsMatchInProgressRequest](#protos.IsMatchInProgressRequest)
     - [UnloadReply](#protos.UnloadReply)
@@ -20,6 +22,31 @@
 
 ## protos/ai_module_api.proto
 RPC calls that are general to the AI Module and do not belong to any subsystem.
+
+
+<a name="protos.GetGameDataFilePathReply"></a>
+
+### GetGameDataFilePathReply
+`GetGameDataFilePathRequest` call reply.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [string](#string) |  |  |
+
+
+
+
+
+
+<a name="protos.GetGameDataFilePathRequest"></a>
+
+### GetGameDataFilePathRequest
+`GetGameDataFilePathRequest` call parameters.
+
+
+
+
 
 
 <a name="protos.IsMatchInProgressReply"></a>
@@ -81,6 +108,7 @@ RPC calls that are general to the AI Module and do not belong to any subsystem.
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
 | IsMatchInProgress | [IsMatchInProgressRequest](#protos.IsMatchInProgressRequest) | [IsMatchInProgressReply](#protos.IsMatchInProgressReply) | Check if a match is currently in progress. |
+| GetGameDataFilePath | [GetGameDataFilePathRequest](#protos.GetGameDataFilePathRequest) | [GetGameDataFilePathReply](#protos.GetGameDataFilePathReply) | Get the path to the game data (.dat) file that is being used by the game. Only available on AoC. |
 | Unload | [UnloadRequest](#protos.UnloadRequest) | [UnloadReply](#protos.UnloadReply) | Cancel any pending RPC calls, close the RPC server, remove detours and detach the AI Module from the game process. |
 
  

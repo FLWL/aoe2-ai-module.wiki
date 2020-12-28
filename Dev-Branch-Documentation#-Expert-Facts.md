@@ -115,9 +115,9 @@
     - [GateCount](#protos.expert.fact.GateCount)
     - [GateCountResult](#protos.expert.fact.GateCountResult)
     - [Goal](#protos.expert.fact.Goal)
+    - [GoalList](#protos.expert.fact.GoalList)
+    - [GoalListResult](#protos.expert.fact.GoalListResult)
     - [GoalResult](#protos.expert.fact.GoalResult)
-    - [Goals](#protos.expert.fact.Goals)
-    - [GoalsResult](#protos.expert.fact.GoalsResult)
     - [GoldAmount](#protos.expert.fact.GoldAmount)
     - [GoldAmountResult](#protos.expert.fact.GoldAmountResult)
     - [HoldKohRuin](#protos.expert.fact.HoldKohRuin)
@@ -207,6 +207,8 @@
     - [StoneAmount](#protos.expert.fact.StoneAmount)
     - [StoneAmountResult](#protos.expert.fact.StoneAmountResult)
     - [StrategicNumber](#protos.expert.fact.StrategicNumber)
+    - [StrategicNumberList](#protos.expert.fact.StrategicNumberList)
+    - [StrategicNumberListResult](#protos.expert.fact.StrategicNumberListResult)
     - [StrategicNumberResult](#protos.expert.fact.StrategicNumberResult)
     - [TauntDetected](#protos.expert.fact.TauntDetected)
     - [TauntDetectedResult](#protos.expert.fact.TauntDetectedResult)
@@ -267,6 +269,8 @@
     - [UpIdleUnitCount](#protos.expert.fact.UpIdleUnitCount)
     - [UpIdleUnitCountResult](#protos.expert.fact.UpIdleUnitCountResult)
     - [UpObjectData](#protos.expert.fact.UpObjectData)
+    - [UpObjectDataList](#protos.expert.fact.UpObjectDataList)
+    - [UpObjectDataListResult](#protos.expert.fact.UpObjectDataListResult)
     - [UpObjectDataResult](#protos.expert.fact.UpObjectDataResult)
     - [UpObjectTargetData](#protos.expert.fact.UpObjectTargetData)
     - [UpObjectTargetDataResult](#protos.expert.fact.UpObjectTargetDataResult)
@@ -308,6 +312,8 @@
     - [UpResourceAmountResult](#protos.expert.fact.UpResourceAmountResult)
     - [UpResourcePercent](#protos.expert.fact.UpResourcePercent)
     - [UpResourcePercentResult](#protos.expert.fact.UpResourcePercentResult)
+    - [UpSearchObjectIdList](#protos.expert.fact.UpSearchObjectIdList)
+    - [UpSearchObjectIdListResult](#protos.expert.fact.UpSearchObjectIdListResult)
     - [UpTimerStatus](#protos.expert.fact.UpTimerStatus)
     - [UpTimerStatusResult](#protos.expert.fact.UpTimerStatusResult)
     - [UpTrainSiteReady](#protos.expert.fact.UpTrainSiteReady)
@@ -341,7 +347,7 @@ Fact request and response definitions for use with Expert API subsystem `Execute
 <a name="protos.expert.fact.AttackSoldierCount"></a>
 
 ### AttackSoldierCount
-Retrieve the amount of player&#39;s land military units designated as attackers
+Retrieve the amount of player&#39;s land military units designated as attackers.
 
 
 
@@ -351,7 +357,7 @@ Retrieve the amount of player&#39;s land military units designated as attackers
 <a name="protos.expert.fact.AttackSoldierCountResult"></a>
 
 ### AttackSoldierCountResult
-Response for the `AttackSoldierCount` fact
+Response for the `AttackSoldierCount` fact.
 
 
 | Field | Type | Label | Description |
@@ -366,7 +372,7 @@ Response for the `AttackSoldierCount` fact
 <a name="protos.expert.fact.AttackWarboatCount"></a>
 
 ### AttackWarboatCount
-Retrieve the amount of player&#39;s naval military units designated as attackers
+Retrieve the amount of player&#39;s naval military units designated as attackers.
 
 
 
@@ -376,7 +382,7 @@ Retrieve the amount of player&#39;s naval military units designated as attackers
 <a name="protos.expert.fact.AttackWarboatCountResult"></a>
 
 ### AttackWarboatCountResult
-Response for the `AttackWarboatCount` fact
+Response for the `AttackWarboatCount` fact.
 
 
 | Field | Type | Label | Description |
@@ -391,12 +397,12 @@ Response for the `AttackWarboatCount` fact
 <a name="protos.expert.fact.BuildingAvailable"></a>
 
 ### BuildingAvailable
-Check whether a building of certain type is available. This does not check if the player has the resources to build it
+Check whether a building of certain type is available. This does not check if the player has the resources to build it.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  | building type to check |
+| inConstBuildingId | [int32](#int32) |  | building type to check |
 
 
 
@@ -406,7 +412,7 @@ Check whether a building of certain type is available. This does not check if th
 <a name="protos.expert.fact.BuildingAvailableResult"></a>
 
 ### BuildingAvailableResult
-Response for the `BuildingAvailable` fact
+Response for the `BuildingAvailable` fact.
 
 
 | Field | Type | Label | Description |
@@ -476,7 +482,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -506,7 +512,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -536,7 +542,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -566,8 +572,8 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
-| wallType | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
+| inConstWallId | [int32](#int32) |  |  |
 
 
 
@@ -597,7 +603,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -627,7 +633,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -657,7 +663,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -672,7 +678,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -702,7 +708,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -747,8 +753,8 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
-| wallType | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
+| inConstWallId | [int32](#int32) |  |  |
 
 
 
@@ -778,8 +784,8 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
-| wallType | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
+| inConstWallId | [int32](#int32) |  |  |
 
 
 
@@ -809,7 +815,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| buildingType | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -839,7 +845,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -869,7 +875,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -899,7 +905,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -929,7 +935,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -1009,7 +1015,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -1039,7 +1045,7 @@ Response for the `BuildingAvailable` fact
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -1069,7 +1075,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -1099,8 +1105,8 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| buildingType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -1130,7 +1136,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -1160,8 +1166,8 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| unitType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -1214,11 +1220,6 @@ Currently unimplemented in AoC version.
 
 
 
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| civ | [int32](#int32) |  |  |
-
-
 
 
 
@@ -1231,7 +1232,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [int32](#int32) |  |  |
 
 
 
@@ -1271,7 +1272,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -1301,7 +1302,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| commodityType | [int32](#int32) |  |  |
+| inConstCommodity | [int32](#int32) |  |  |
 
 
 
@@ -1506,7 +1507,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| value | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -1536,7 +1537,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -1641,7 +1642,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -1671,8 +1672,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| eventType | [int32](#int32) |  |  |
-| id | [int32](#int32) |  |  |
+| inConstEventType | [int32](#int32) |  |  |
+| inConstEventId | [int32](#int32) |  |  |
 
 
 
@@ -1860,7 +1861,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -1890,7 +1891,32 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
+| inConstGoalId | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.GoalList"></a>
+
+### GoalList
+Custom fact. Retrieve all goals as a list starting from index 0.
+
+
+
+
+
+
+<a name="protos.expert.fact.GoalListResult"></a>
+
+### GoalListResult
+Response for the `GoalList` fact.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [sint32](#sint32) | repeated | all goals as a list starting from index 0 |
 
 
 
@@ -1905,32 +1931,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [int32](#int32) |  |  |
-
-
-
-
-
-
-<a name="protos.expert.fact.Goals"></a>
-
-### Goals
-
-
-
-
-
-
-
-<a name="protos.expert.fact.GoalsResult"></a>
-
-### GoalsResult
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| result | [int32](#int32) | repeated |  |
+| result | [sint32](#sint32) |  |  |
 
 
 
@@ -2068,11 +2069,6 @@ Only available in DE.
 
 
 
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| mapSize | [int32](#int32) |  |  |
-
-
 
 
 
@@ -2085,7 +2081,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [int32](#int32) |  |  |
 
 
 
@@ -2096,11 +2092,6 @@ Only available in DE.
 
 ### MapType
 
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| mapType | [int32](#int32) |  |  |
 
 
 
@@ -2115,7 +2106,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [int32](#int32) |  |  |
 
 
 
@@ -2155,7 +2146,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2185,7 +2176,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2215,7 +2206,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2245,7 +2236,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2275,7 +2266,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2305,7 +2296,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2368,7 +2359,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2398,8 +2389,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| buildingType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -2429,7 +2420,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2444,7 +2435,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| result | [int32](#int32) |  |  |
 
 
 
@@ -2459,7 +2450,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2489,7 +2480,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2519,7 +2510,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2549,7 +2540,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2579,7 +2570,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2609,7 +2600,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2639,8 +2630,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| stance | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstESPlayerStance | [int32](#int32) |  |  |
 
 
 
@@ -2670,8 +2661,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| resourceType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -2686,8 +2677,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| resourceType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -2732,7 +2723,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -2762,8 +2753,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| unitType | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -2918,7 +2909,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -2948,7 +2939,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| researchType | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
 
 
 
@@ -2978,7 +2969,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceType | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -3008,8 +2999,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalId | [int32](#int32) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstSharedGoalId | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
 
 
 
@@ -3089,8 +3080,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| stance | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstESPlayerStance | [int32](#int32) |  |  |
 
 
 
@@ -3195,7 +3186,32 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| strategicNumber | [int32](#int32) |  |  |
+| inConstSnId | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.StrategicNumberList"></a>
+
+### StrategicNumberList
+Custom fact. Retrieve all strategic numbers as a list.
+
+
+
+
+
+
+<a name="protos.expert.fact.StrategicNumberListResult"></a>
+
+### StrategicNumberListResult
+Response for the `StrategicNumberList` custom fact.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [int32](#int32) | repeated | list of all strategic numbers |
 
 
 
@@ -3225,8 +3241,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerNumber | [int32](#int32) |  |  |
-| tauntId | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
+| inConstTauntId | [int32](#int32) |  |  |
 
 
 
@@ -3256,7 +3272,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| timerId | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
 
 
 
@@ -3366,7 +3382,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -3446,7 +3462,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -3476,7 +3492,7 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| unitType | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
 
 
 
@@ -3506,8 +3522,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| computerAlly | [int32](#int32) |  |  |
-| goalId | [int32](#int32) |  |  |
+| inPlayerComputerAllyPlayer | [int32](#int32) |  |  |
+| inGoalId | [int32](#int32) |  |  |
 
 
 
@@ -3537,8 +3553,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| ally | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
+| inPlayerAllyPlayer | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
 
 
 
@@ -3568,8 +3584,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| ally | [int32](#int32) |  |  |
-| resourceAmount | [int32](#int32) |  |  |
+| inPlayerAllyPlayer | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
 
 
 
@@ -3599,8 +3615,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| computerAlly | [int32](#int32) |  |  |
-| snId | [int32](#int32) |  |  |
+| inPlayerComputerAllyPlayer | [int32](#int32) |  |  |
+| inSnId | [int32](#int32) |  |  |
 
 
 
@@ -3655,8 +3671,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -3686,9 +3703,10 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -3703,10 +3721,11 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| goalPoint | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -3751,9 +3770,10 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| techId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
+| inGoalTechId | [int32](#int32) |  |  |
+| inSnTechId | [int32](#int32) |  |  |
 
 
 
@@ -3783,7 +3803,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| searchSource | [int32](#int32) |  |  |
+| inConstSearchSource | [int32](#int32) |  |  |
 
 
 
@@ -3813,9 +3833,10 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| escrowState | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inGoalEscrowState | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -3940,13 +3961,12 @@ Type operator parameter is currently ignored in AoC version.
 <a name="protos.expert.fact.UpGaiaTypeCount"></a>
 
 ### UpGaiaTypeCount
-Type operator parameter is currently ignored in AoC version.
+
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| resource | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -3971,13 +3991,12 @@ Type operator parameter is currently ignored in AoC version.
 <a name="protos.expert.fact.UpGaiaTypeCountTotal"></a>
 
 ### UpGaiaTypeCountTotal
-Type operator parameter is currently ignored in AoC version.
+
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| resource | [int32](#int32) |  |  |
+| inConstResource | [int32](#int32) |  |  |
 
 
 
@@ -4007,8 +4026,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| groupId | [int32](#int32) |  |  |
+| inConstGroupId | [int32](#int32) |  |  |
+| inGoalGroupId | [int32](#int32) |  |  |
+| inSnGroupId | [int32](#int32) |  |  |
 
 
 
@@ -4038,7 +4058,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| idleType | [int32](#int32) |  |  |
+| inConstIdleType | [int32](#int32) |  |  |
 
 
 
@@ -4068,7 +4088,32 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectData | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.UpObjectDataList"></a>
+
+### UpObjectDataList
+Custom fact. Retrieve current target object&#39;s all data values as a list.
+
+
+
+
+
+
+<a name="protos.expert.fact.UpObjectDataListResult"></a>
+
+### UpObjectDataListResult
+Response for the `UpObjectDataList` custom fact.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [int32](#int32) | repeated | list of all current target object&#39;s data values |
 
 
 
@@ -4098,7 +4143,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| objectData | [int32](#int32) |  |  |
+| inConstObjectData | [int32](#int32) |  |  |
 
 
 
@@ -4128,8 +4173,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 
@@ -4159,8 +4205,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 
@@ -4190,8 +4237,8 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| strict | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstStrict | [int32](#int32) |  |  |
 
 
 
@@ -4221,8 +4268,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 
@@ -4252,8 +4300,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| buildingId | [int32](#int32) |  |  |
+| inConstBuildingId | [int32](#int32) |  |  |
+| inGoalBuildingId | [int32](#int32) |  |  |
+| inSnBuildingId | [int32](#int32) |  |  |
 
 
 
@@ -4283,7 +4332,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| player | [int32](#int32) |  |  |
+| inPlayerAnyPlayer | [int32](#int32) |  |  |
 
 
 
@@ -4313,7 +4362,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| playerStance | [int32](#int32) |  |  |
+| inConstPlayerStance | [int32](#int32) |  |  |
 
 
 
@@ -4343,9 +4392,10 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
-| typeOp | [int32](#int32) |  |  |
-| objectId | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
+| inConstObjectId | [int32](#int32) |  |  |
+| inGoalObjectId | [int32](#int32) |  |  |
+| inSnObjectId | [int32](#int32) |  |  |
 
 
 
@@ -4375,8 +4425,8 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint1 | [int32](#int32) |  |  |
-| goalPoint2 | [int32](#int32) |  |  |
+| inGoalPoint1 | [int32](#int32) |  |  |
+| inGoalPoint2 | [int32](#int32) |  |  |
 
 
 
@@ -4406,7 +4456,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -4436,7 +4486,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -4466,7 +4516,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -4496,7 +4546,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| goalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 
@@ -4526,7 +4576,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| projectileType | [int32](#int32) |  |  |
+| inConstProjectileType | [int32](#int32) |  |  |
 
 
 
@@ -4556,7 +4606,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| projectileType | [int32](#int32) |  |  |
+| inConstProjectileType | [int32](#int32) |  |  |
 
 
 
@@ -4611,8 +4661,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| techId | [int32](#int32) |  |  |
+| inConstTechId | [int32](#int32) |  |  |
+| inGoalTechId | [int32](#int32) |  |  |
+| inSnTechId | [int32](#int32) |  |  |
 
 
 
@@ -4642,7 +4693,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceAmount | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
 
 
 
@@ -4672,7 +4723,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| resourceAmount | [int32](#int32) |  |  |
+| inConstResourceAmount | [int32](#int32) |  |  |
 
 
 
@@ -4694,6 +4745,38 @@ Type operator parameter is currently ignored in AoC version.
 
 
 
+<a name="protos.expert.fact.UpSearchObjectIdList"></a>
+
+### UpSearchObjectIdList
+Custom fact. Retrieve a list of object IDs in the specified search source.
+Note that if there is no target object set before calling this function, it
+may set one itself.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| inConstSearchSource | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.UpSearchObjectIdListResult"></a>
+
+### UpSearchObjectIdListResult
+Response for the `UpSearchObjectIdList` custom fact.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| result | [int32](#int32) | repeated | list of objects&#39; IDs that are in a specified search source |
+
+
+
+
+
+
 <a name="protos.expert.fact.UpTimerStatus"></a>
 
 ### UpTimerStatus
@@ -4702,7 +4785,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| timerId | [int32](#int32) |  |  |
+| inConstTimerId | [int32](#int32) |  |  |
 
 
 
@@ -4732,8 +4815,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -4763,8 +4847,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -4794,8 +4879,9 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| typeOp | [int32](#int32) |  |  |
-| unitId | [int32](#int32) |  |  |
+| inConstUnitId | [int32](#int32) |  |  |
+| inGoalUnitId | [int32](#int32) |  |  |
+| inSnUnitId | [int32](#int32) |  |  |
 
 
 
@@ -4825,7 +4911,7 @@ Type operator parameter is currently ignored in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| victoryCondition | [int32](#int32) |  |  |
+| inConstVictory | [int32](#int32) |  |  |
 
 
 
@@ -4855,7 +4941,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
@@ -4885,7 +4971,7 @@ Currently unimplemented in AoC version.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| perimeter | [int32](#int32) |  |  |
+| inConstPerimeter | [int32](#int32) |  |  |
 
 
 
