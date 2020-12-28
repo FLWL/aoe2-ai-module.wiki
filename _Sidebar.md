@@ -1,4 +1,9 @@
   * [Home](./Home)
+  * Documentation
+    * [AI Module API](./Documentation%23-AI-Module-API)
+    * [Expert API](./Documentation%23-Expert-API)
+    * [Expert Actions](./Documentation%23-Expert-Actions)
+    * [Expert Facts](./Documentation%23-Expert-Facts)
   * Dev Branch Documentation
     * [AI Module API](./Dev-Branch-Documentation%23-AI-Module-API)
     * [Expert API](./Dev-Branch-Documentation%23-Expert-API)
