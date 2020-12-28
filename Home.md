@@ -1,1 +1,1 @@
-Welcome to the aoe2-ai-module wiki!
+Welcome to the AoE2 AI Module wiki. You can find the documentation for RPC calls from the sidebar menu on the right side of the screen.
