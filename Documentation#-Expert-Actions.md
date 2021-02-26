@@ -2198,8 +2198,8 @@ Only available in DE.
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| inGoalPoint1 | [int32](#int32) |  |  |
-| inGoalPoint2 | [int32](#int32) |  |  |
+| outGoalPoint | [int32](#int32) |  |  |
+| inGoalPoint | [int32](#int32) |  |  |
 
 
 

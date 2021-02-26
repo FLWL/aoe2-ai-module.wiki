@@ -134,6 +134,10 @@
     - [MapTypeResult](#protos.expert.fact.MapTypeResult)
     - [MilitaryPopulation](#protos.expert.fact.MilitaryPopulation)
     - [MilitaryPopulationResult](#protos.expert.fact.MilitaryPopulationResult)
+    - [ModMapDimensions](#protos.expert.fact.ModMapDimensions)
+    - [ModMapDimensionsResult](#protos.expert.fact.ModMapDimensionsResult)
+    - [ModMapTiles](#protos.expert.fact.ModMapTiles)
+    - [ModMapTilesResult](#protos.expert.fact.ModMapTilesResult)
     - [PlayerComputer](#protos.expert.fact.PlayerComputer)
     - [PlayerComputerResult](#protos.expert.fact.PlayerComputerResult)
     - [PlayerHuman](#protos.expert.fact.PlayerHuman)
@@ -212,6 +216,7 @@
     - [StrategicNumberResult](#protos.expert.fact.StrategicNumberResult)
     - [TauntDetected](#protos.expert.fact.TauntDetected)
     - [TauntDetectedResult](#protos.expert.fact.TauntDetectedResult)
+    - [Tile](#protos.expert.fact.Tile)
     - [TimerTriggered](#protos.expert.fact.TimerTriggered)
     - [TimerTriggeredResult](#protos.expert.fact.TimerTriggeredResult)
     - [TownUnderAttack](#protos.expert.fact.TownUnderAttack)
@@ -2138,6 +2143,59 @@ Response for the `GoalList` fact.
 
 
 
+<a name="protos.expert.fact.ModMapDimensions"></a>
+
+### ModMapDimensions
+
+
+
+
+
+
+
+<a name="protos.expert.fact.ModMapDimensionsResult"></a>
+
+### ModMapDimensionsResult
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| width | [int32](#int32) |  |  |
+| height | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.ModMapTiles"></a>
+
+### ModMapTiles
+
+
+
+
+
+
+
+<a name="protos.expert.fact.ModMapTilesResult"></a>
+
+### ModMapTilesResult
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| mapWidth | [int32](#int32) |  |  |
+| mapHeight | [int32](#int32) |  |  |
+| tiles | [Tile](#protos.expert.fact.Tile) | repeated |  |
+
+
+
+
+
+
 <a name="protos.expert.fact.PlayerComputer"></a>
 
 ### PlayerComputer
@@ -3258,6 +3316,25 @@ Response for the `StrategicNumberList` custom fact.
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | result | [bool](#bool) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.fact.Tile"></a>
+
+### Tile
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| x | [int32](#int32) |  |  |
+| y | [int32](#int32) |  |  |
+| height | [int32](#int32) |  |  |
+| terrain | [int32](#int32) |  |  |
+| visibility | [int32](#int32) |  |  |
 
 
 
