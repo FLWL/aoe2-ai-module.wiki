@@ -66,7 +66,9 @@ command to be conditionally executed can be anything, including a fact.
 | ----- | ---- | ----- | ----------- |
 | fact | [google.protobuf.Any](#google.protobuf.Any) |  |  |
 | compareOp | [string](#string) |  |  |
-| value | [int32](#int32) |  |  |
+| inConstValue | [int32](#int32) |  |  |
+| inGoalValue | [int32](#int32) |  |  |
+| inSnValue | [int32](#int32) |  |  |
 | command | [google.protobuf.Any](#google.protobuf.Any) |  |  |
 
 
