@@ -6,8 +6,8 @@
 - [protos/expert/expert_api.proto](#protos/expert/expert_api.proto)
     - [CommandList](#protos.expert.CommandList)
     - [CommandResultList](#protos.expert.CommandResultList)
-    - [ResolveConstRequest](#protos.expert.ResolveConstRequest)
-    - [ResolveConstResponse](#protos.expert.ResolveConstResponse)
+    - [ConditionalCommand](#protos.expert.ConditionalCommand)
+    - [ConditionalCommandResult](#protos.expert.ConditionalCommandResult)
   
     - [ExpertAPI](#protos.expert.ExpertAPI)
   
@@ -54,30 +54,36 @@ RPC calls provided by the Expert API subsystem.
 
 
 
-<a name="protos.expert.ResolveConstRequest"></a>
+<a name="protos.expert.ConditionalCommand"></a>
 
-### ResolveConstRequest
-Experimental. Currently unsupported.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| constToResolve | [string](#string) |  |  |
-
-
-
-
-
-
-<a name="protos.expert.ResolveConstResponse"></a>
-
-### ResolveConstResponse
-Experimental. Currently unsupported.
+### ConditionalCommand
+An optional structure that can be put in the CommandList message commands list. The server
+will evaluate the fact and compare it to the specified value using the operator given. The
+command to be conditionally executed can be anything, including a fact.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| constValue | [int32](#int32) |  |  |
+| fact | [google.protobuf.Any](#google.protobuf.Any) |  |  |
+| compareOp | [string](#string) |  |  |
+| value | [int32](#int32) |  |  |
+| command | [google.protobuf.Any](#google.protobuf.Any) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.ConditionalCommandResult"></a>
+
+### ConditionalCommandResult
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| fired | [bool](#bool) |  |  |
+| result | [google.protobuf.Any](#google.protobuf.Any) |  |  |
 
 
 
@@ -98,7 +104,6 @@ Experimental. Currently unsupported.
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
 | ExecuteCommandList | [CommandList](#protos.expert.CommandList) | [CommandResultList](#protos.expert.CommandResultList) | Send a list of expert actions and facts (commands) to the AI Module. The list will be processed during the next AI tick for the specified player. If that does not occur in 5 seconds, an error code will be returned. |
-| ResolveConst | [ResolveConstRequest](#protos.expert.ResolveConstRequest) | [ResolveConstResponse](#protos.expert.ResolveConstResponse) | Experimental. Currently unsupported. |
 
  
 

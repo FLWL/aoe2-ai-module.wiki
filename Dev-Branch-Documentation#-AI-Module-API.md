@@ -6,10 +6,12 @@
 - [protos/ai_module_api.proto](#protos/ai_module_api.proto)
     - [GetGameDataFilePathReply](#protos.GetGameDataFilePathReply)
     - [GetGameDataFilePathRequest](#protos.GetGameDataFilePathRequest)
-    - [IsMatchInProgressReply](#protos.IsMatchInProgressReply)
-    - [IsMatchInProgressRequest](#protos.IsMatchInProgressRequest)
+    - [GetMatchStatusReply](#protos.GetMatchStatusReply)
+    - [GetMatchStatusRequest](#protos.GetMatchStatusRequest)
     - [UnloadReply](#protos.UnloadReply)
     - [UnloadRequest](#protos.UnloadRequest)
+  
+    - [GetMatchStatusReply.MatchStatus](#protos.GetMatchStatusReply.MatchStatus)
   
     - [AIModuleAPI](#protos.AIModuleAPI)
   
@@ -49,25 +51,25 @@ RPC calls that are general to the AI Module and do not belong to any subsystem.
 
 
 
-<a name="protos.IsMatchInProgressReply"></a>
+<a name="protos.GetMatchStatusReply"></a>
 
-### IsMatchInProgressReply
-`IsMatchInProgressRequest` call reply.
+### GetMatchStatusReply
+`GetMatchStatusReply` call reply.
 
 
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
-| result | [bool](#bool) |  |  |
+| matchStatus | [GetMatchStatusReply.MatchStatus](#protos.GetMatchStatusReply.MatchStatus) |  |  |
 
 
 
 
 
 
-<a name="protos.IsMatchInProgressRequest"></a>
+<a name="protos.GetMatchStatusRequest"></a>
 
-### IsMatchInProgressRequest
-`IsMatchInProgressRequest` call parameters.
+### GetMatchStatusRequest
+`GetMatchStatusRequest` call parameters.
 
 
 
@@ -95,6 +97,20 @@ RPC calls that are general to the AI Module and do not belong to any subsystem.
 
  
 
+
+<a name="protos.GetMatchStatusReply.MatchStatus"></a>
+
+### GetMatchStatusReply.MatchStatus
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| IN_PROGRESS | 0 |  |
+| FINISHED | 1 |  |
+| NO_MATCH | 2 |  |
+| LOADING | 3 |  |
+
+
  
 
  
@@ -107,7 +123,7 @@ RPC calls that are general to the AI Module and do not belong to any subsystem.
 
 | Method Name | Request Type | Response Type | Description |
 | ----------- | ------------ | ------------- | ------------|
-| IsMatchInProgress | [IsMatchInProgressRequest](#protos.IsMatchInProgressRequest) | [IsMatchInProgressReply](#protos.IsMatchInProgressReply) | Check if a match is currently in progress. |
+| GetMatchStatus | [GetMatchStatusRequest](#protos.GetMatchStatusRequest) | [GetMatchStatusReply](#protos.GetMatchStatusReply) | Get the current match status to determine if match has been started or finished. |
 | GetGameDataFilePath | [GetGameDataFilePathRequest](#protos.GetGameDataFilePathRequest) | [GetGameDataFilePathReply](#protos.GetGameDataFilePathReply) | Get the path to the game data (.dat) file that is being used by the game. Only available on AoC. |
 | Unload | [UnloadRequest](#protos.UnloadRequest) | [UnloadReply](#protos.UnloadReply) | Cancel any pending RPC calls, close the RPC server, remove detours and detach the AI Module from the game process. |
 

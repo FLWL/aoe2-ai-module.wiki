@@ -80,6 +80,14 @@
     - [EnableWallPlacementResult](#protos.expert.action.EnableWallPlacementResult)
     - [FeBreakPoint](#protos.expert.action.FeBreakPoint)
     - [FeBreakPointResult](#protos.expert.action.FeBreakPointResult)
+    - [FeCcEffectAmount](#protos.expert.action.FeCcEffectAmount)
+    - [FeCcEffectAmountResult](#protos.expert.action.FeCcEffectAmountResult)
+    - [FeCcEffectPercent](#protos.expert.action.FeCcEffectPercent)
+    - [FeCcEffectPercentResult](#protos.expert.action.FeCcEffectPercentResult)
+    - [FeGetSignal](#protos.expert.action.FeGetSignal)
+    - [FeGetSignalResult](#protos.expert.action.FeGetSignalResult)
+    - [FeSetSignal](#protos.expert.action.FeSetSignal)
+    - [FeSetSignalResult](#protos.expert.action.FeSetSignalResult)
     - [GenerateRandomNumber](#protos.expert.action.GenerateRandomNumber)
     - [GenerateRandomNumberResult](#protos.expert.action.GenerateRandomNumberResult)
     - [Log](#protos.expert.action.Log)
@@ -1379,6 +1387,117 @@ Only available in DE.
 <a name="protos.expert.action.FeBreakPointResult"></a>
 
 ### FeBreakPointResult
+Only available in DE.
+
+
+
+
+
+
+<a name="protos.expert.action.FeCcEffectAmount"></a>
+
+### FeCcEffectAmount
+Only available in DE.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
+| param3 | [int32](#int32) |  |  |
+| param4 | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.action.FeCcEffectAmountResult"></a>
+
+### FeCcEffectAmountResult
+Only available in DE.
+
+
+
+
+
+
+<a name="protos.expert.action.FeCcEffectPercent"></a>
+
+### FeCcEffectPercent
+Only available in DE.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
+| param3 | [int32](#int32) |  |  |
+| param4 | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.action.FeCcEffectPercentResult"></a>
+
+### FeCcEffectPercentResult
+Only available in DE.
+
+
+
+
+
+
+<a name="protos.expert.action.FeGetSignal"></a>
+
+### FeGetSignal
+Only available in DE.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
+| param3 | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.action.FeGetSignalResult"></a>
+
+### FeGetSignalResult
+Only available in DE.
+
+
+
+
+
+
+<a name="protos.expert.action.FeSetSignal"></a>
+
+### FeSetSignal
+Only available in DE.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| param1 | [int32](#int32) |  |  |
+| param2 | [int32](#int32) |  |  |
+| param3 | [int32](#int32) |  |  |
+| param4 | [int32](#int32) |  |  |
+
+
+
+
+
+
+<a name="protos.expert.action.FeSetSignalResult"></a>
+
+### FeSetSignalResult
 Only available in DE.
 
 
