@@ -8,6 +8,7 @@
     * [AI Module API](./Dev-Branch-Documentation%23-AI-Module-API)
     * [Expert API](./Dev-Branch-Documentation%23-Expert-API)
     * [Expert Actions](./Dev-Branch-Documentation%23-Expert-Actions)
+    * [Expert Commands](./Dev-Branch-Documentation%23-Expert-Commands)
     * [Expert Facts](./Dev-Branch-Documentation%23-Expert-Facts)
 
 
